@@ -9,8 +9,7 @@
 ![Mongoose](https://img.shields.io/badge/Mongoose-8-880000)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
 
-An e-commerce analytics and order-management web application built on the **Olist Brazilian E-Commerce** dataset (Sept 2016 – Oct 2018, ~99,441 orders, ~32,951 products, and ~3,095 sellers).
-
+An e-commerce analytics and order-management web application built on the **Olist Brazilian E-Commerce** dataset 
 ## Features
 
 - **Dashboard**: KPI summary cards (orders, revenue, AOV, rating, delivery time, cancellations), monthly orders & revenue trend, order status breakdown, payment method split, top product categories and seller cities by revenue, delivery time & late-delivery rate, and date-range presets (`2017`, `2018`, `All time`).
