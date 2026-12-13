@@ -1,5 +1,14 @@
 # OrderFlow
 
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-6-CA4245?logo=reactrouter&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-2-22B5BF)
+![Axios](https://img.shields.io/badge/Axios-1.7-5A29E4?logo=axios&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-Express_4-339933?logo=nodedotjs&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-8-880000)
+![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
+
 An e-commerce analytics and order-management web application built on the **Olist Brazilian E-Commerce** dataset (Sept 2016 – Oct 2018, ~99,441 orders, ~32,951 products, and ~3,095 sellers).
 
 ## Features
